@@ -38,7 +38,7 @@ navigation:
       url: /index.html
     - title: About
       url: /about
-    - title: Current Breweries
+    - title: Breweries
       url: /breweries
     - title: Events
       url: /events

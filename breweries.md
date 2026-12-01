@@ -11,7 +11,3 @@ Every 4th Wednesday @ Langhorne
 [![Broken Goblet Logo](/assets/img/breweries/brokengoblet_logo_bw.png){: width="300"}](https://www.brokengoblet.com)  
 Every 3rd Wednesday @ The Mixing Room
 
-[![Second Sin Logo](/assets/img/breweries/secondsin.jpg){: width="300"}](https://www.secondsinbrewing.com/)  
-Every 2nd Thursday @ Bristol
-
-
