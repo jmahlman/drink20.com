@@ -14,3 +14,4 @@
 20261118-1@drink20.com  # 2026-11-18 November Goblets and Goblins at Broken Goblet Brewing
 20261122-1@drink20.com  # 2026-11-22 Tabletop Brunch at Aristaeus
 20261216-1@drink20.com  # 2026-12-16 Final 2026 Goblets and Goblins at Broken Goblet Brewing
+20261220-1@drink20.com  # 2026-12-20 Tabletop Brunch at Aristaeus, Part 2
